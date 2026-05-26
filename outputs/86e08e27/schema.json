@@ -1,0 +1,150 @@
+{
+  "run_id": "86e08e27",
+  "ui_schema": {
+    "pages": [
+      {
+        "name": "Dashboard",
+        "route": "/dashboard",
+        "layout": "default",
+        "components": [
+          {
+            "name": "DashboardView",
+            "type": "card",
+            "fields": []
+          }
+        ]
+      },
+      {
+        "name": "Login",
+        "route": "/login",
+        "layout": "default",
+        "components": [
+          {
+            "name": "LoginView",
+            "type": "card",
+            "fields": []
+          }
+        ]
+      }
+    ]
+  },
+  "api_schema": {
+    "endpoints": [
+      {
+        "path": "/api/user",
+        "method": "GET",
+        "request_fields": [],
+        "response_fields": [
+          "id",
+          "email"
+        ],
+        "roles": [
+          "admin",
+          "user"
+        ]
+      },
+      {
+        "path": "/api/userrole",
+        "method": "GET",
+        "request_fields": [],
+        "response_fields": [
+          "role"
+        ],
+        "roles": [
+          "admin",
+          "user"
+        ]
+      }
+    ]
+  },
+  "db_schema": {
+    "tables": [
+      {
+        "name": "user",
+        "columns": [
+          {
+            "name": "id",
+            "type": "integer",
+            "nullable": false,
+            "unique": true
+          },
+          {
+            "name": "created_at",
+            "type": "datetime",
+            "nullable": true,
+            "unique": false
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "nullable": true,
+            "unique": false
+          },
+          {
+            "name": "email",
+            "type": "string",
+            "nullable": true,
+            "unique": false
+          }
+        ],
+        "relations": []
+      },
+      {
+        "name": "userrole",
+        "columns": [
+          {
+            "name": "id",
+            "type": "integer",
+            "nullable": false,
+            "unique": true
+          },
+          {
+            "name": "created_at",
+            "type": "datetime",
+            "nullable": true,
+            "unique": false
+          },
+          {
+            "name": "role",
+            "type": "string",
+            "nullable": true,
+            "unique": false
+          }
+        ],
+        "relations": []
+      }
+    ]
+  },
+  "auth_rules": {
+    "rules": [
+      {
+        "role": "admin",
+        "resource": "user",
+        "actions": [
+          "read"
+        ]
+      },
+      {
+        "role": "admin",
+        "resource": "userrole",
+        "actions": [
+          "read"
+        ]
+      },
+      {
+        "role": "user",
+        "resource": "user",
+        "actions": [
+          "read"
+        ]
+      },
+      {
+        "role": "user",
+        "resource": "userrole",
+        "actions": [
+          "read"
+        ]
+      }
+    ]
+  }
+}

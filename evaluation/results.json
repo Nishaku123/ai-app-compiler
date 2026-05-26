@@ -1,0 +1,512 @@
+[
+  {
+    "id": "normal_01",
+    "category": "normal",
+    "run_id": "d7cb8a4d",
+    "success": true,
+    "failed_stage": null,
+    "error": null,
+    "retries": 0,
+    "latency_s": 121.556,
+    "stage_times": {
+      "intent": 27.591,
+      "design": 22.469,
+      "schema": 71.403,
+      "validate": 0.039,
+      "repair": 0.028,
+      "simulate": 0.027
+    },
+    "stage_pass": {
+      "intent": true,
+      "design": true,
+      "schema": true,
+      "validate": true,
+      "repair": true,
+      "simulate": true
+    },
+    "validation_ok": true,
+    "simulation_ok": true
+  },
+  {
+    "id": "normal_02",
+    "category": "normal",
+    "run_id": "de3f6763",
+    "success": true,
+    "failed_stage": null,
+    "error": null,
+    "retries": 0,
+    "latency_s": 84.546,
+    "stage_times": {
+      "intent": 14.836,
+      "design": 26.314,
+      "schema": 43.349,
+      "validate": 0.018,
+      "repair": 0.012,
+      "simulate": 0.018
+    },
+    "stage_pass": {
+      "intent": true,
+      "design": true,
+      "schema": true,
+      "validate": true,
+      "repair": true,
+      "simulate": true
+    },
+    "validation_ok": true,
+    "simulation_ok": true
+  },
+  {
+    "id": "normal_03",
+    "category": "normal",
+    "run_id": "3cdfe96a",
+    "success": false,
+    "failed_stage": "intent",
+    "error": "Schema validation failed: 1 validation error for IntentOutput\ntone\n  Input should be 'formal', 'casual' or 'technical' [type=literal_error, input_value='Technical', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/literal_error",
+    "retries": 0,
+    "latency_s": 25.26,
+    "stage_times": {
+      "intent": 25.26
+    },
+    "stage_pass": {
+      "intent": false
+    },
+    "validation_ok": false,
+    "simulation_ok": false
+  },
+  {
+    "id": "normal_04",
+    "category": "normal",
+    "run_id": "c2372e27",
+    "success": false,
+    "failed_stage": "intent",
+    "error": "Schema validation failed: 5 validation errors for IntentOutput\nfeatures.0\n  Input should be a valid string [type=string_type, input_value={'name': 'chat', 'descrip...or, and message search'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type\nfeatures.1\n  Input should be a valid string [type=string_type, input_value={'name': 'messaging', 'de...rs, and message search'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type\nconstraints.0\n  Input should be a valid string [type=string_type, input_value={'name': 'language', 'value': 'python'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type\nconstraints.1\n  Input should be a valid string [type=string_type, input_value={'name': 'framework', 'value': 'fastapi'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type\nconstraints.2\n  Input should be a valid string [type=string_type, input_value={'name': 'database', 'value': 'sqlite'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type",
+    "retries": 0,
+    "latency_s": 23.271,
+    "stage_times": {
+      "intent": 23.271
+    },
+    "stage_pass": {
+      "intent": false
+    },
+    "validation_ok": false,
+    "simulation_ok": false
+  },
+  {
+    "id": "normal_05",
+    "category": "normal",
+    "run_id": "908e135b",
+    "success": true,
+    "failed_stage": null,
+    "error": null,
+    "retries": 0,
+    "latency_s": 106.571,
+    "stage_times": {
+      "intent": 20.018,
+      "design": 23.336,
+      "schema": 63.177,
+      "validate": 0.015,
+      "repair": 0.012,
+      "simulate": 0.014
+    },
+    "stage_pass": {
+      "intent": true,
+      "design": true,
+      "schema": true,
+      "validate": true,
+      "repair": true,
+      "simulate": true
+    },
+    "validation_ok": true,
+    "simulation_ok": true
+  },
+  {
+    "id": "normal_06",
+    "category": "normal",
+    "run_id": "d7694188",
+    "success": true,
+    "failed_stage": null,
+    "error": null,
+    "retries": 0,
+    "latency_s": 94.176,
+    "stage_times": {
+      "intent": 25.672,
+      "design": 23.418,
+      "schema": 45.045,
+      "validate": 0.016,
+      "repair": 0.012,
+      "simulate": 0.013
+    },
+    "stage_pass": {
+      "intent": true,
+      "design": true,
+      "schema": true,
+      "validate": true,
+      "repair": true,
+      "simulate": true
+    },
+    "validation_ok": true,
+    "simulation_ok": true
+  },
+  {
+    "id": "normal_07",
+    "category": "normal",
+    "run_id": "5cbd0d9b",
+    "success": true,
+    "failed_stage": null,
+    "error": null,
+    "retries": 0,
+    "latency_s": 78.041,
+    "stage_times": {
+      "intent": 14.293,
+      "design": 21.572,
+      "schema": 42.136,
+      "validate": 0.015,
+      "repair": 0.013,
+      "simulate": 0.012
+    },
+    "stage_pass": {
+      "intent": true,
+      "design": true,
+      "schema": true,
+      "validate": true,
+      "repair": true,
+      "simulate": true
+    },
+    "validation_ok": true,
+    "simulation_ok": true
+  },
+  {
+    "id": "normal_08",
+    "category": "normal",
+    "run_id": "7746b8cb",
+    "success": true,
+    "failed_stage": null,
+    "error": null,
+    "retries": 0,
+    "latency_s": 82.099,
+    "stage_times": {
+      "intent": 15.877,
+      "design": 22.791,
+      "schema": 43.381,
+      "validate": 0.017,
+      "repair": 0.014,
+      "simulate": 0.018
+    },
+    "stage_pass": {
+      "intent": true,
+      "design": true,
+      "schema": true,
+      "validate": true,
+      "repair": true,
+      "simulate": true
+    },
+    "validation_ok": true,
+    "simulation_ok": true
+  },
+  {
+    "id": "normal_09",
+    "category": "normal",
+    "run_id": "4986a48d",
+    "success": true,
+    "failed_stage": null,
+    "error": null,
+    "retries": 0,
+    "latency_s": 94.542,
+    "stage_times": {
+      "intent": 23.162,
+      "design": 21.782,
+      "schema": 49.528,
+      "validate": 0.029,
+      "repair": 0.017,
+      "simulate": 0.025
+    },
+    "stage_pass": {
+      "intent": true,
+      "design": true,
+      "schema": true,
+      "validate": true,
+      "repair": true,
+      "simulate": true
+    },
+    "validation_ok": true,
+    "simulation_ok": true
+  },
+  {
+    "id": "normal_10",
+    "category": "normal",
+    "run_id": "9975503e",
+    "success": true,
+    "failed_stage": null,
+    "error": null,
+    "retries": 0,
+    "latency_s": 348.988,
+    "stage_times": {
+      "intent": 16.677,
+      "design": 30.155,
+      "schema": 302.093,
+      "validate": 0.018,
+      "repair": 0.017,
+      "simulate": 0.029
+    },
+    "stage_pass": {
+      "intent": true,
+      "design": true,
+      "schema": true,
+      "validate": true,
+      "repair": true,
+      "simulate": true
+    },
+    "validation_ok": true,
+    "simulation_ok": true
+  },
+  {
+    "id": "edge_01",
+    "category": "edge_vague",
+    "run_id": "4dca0ea9",
+    "success": false,
+    "failed_stage": "intent",
+    "error": "Invalid JSON from model: Expecting value: line 1 column 1 (char 0)",
+    "retries": 0,
+    "latency_s": 13.236,
+    "stage_times": {
+      "intent": 13.235
+    },
+    "stage_pass": {
+      "intent": false
+    },
+    "validation_ok": false,
+    "simulation_ok": false
+  },
+  {
+    "id": "edge_02",
+    "category": "edge_conflicting",
+    "run_id": "7aebb221",
+    "success": false,
+    "failed_stage": "intent",
+    "error": "Schema validation failed: 1 validation error for IntentOutput\ntone\n  Input should be 'formal', 'casual' or 'technical' [type=literal_error, input_value='Technical', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/literal_error",
+    "retries": 0,
+    "latency_s": 27.934,
+    "stage_times": {
+      "intent": 27.934
+    },
+    "stage_pass": {
+      "intent": false
+    },
+    "validation_ok": false,
+    "simulation_ok": false
+  },
+  {
+    "id": "edge_03",
+    "category": "edge_incomplete",
+    "run_id": "ac78b1db",
+    "success": true,
+    "failed_stage": null,
+    "error": null,
+    "retries": 0,
+    "latency_s": 336.381,
+    "stage_times": {
+      "intent": 11.639,
+      "design": 22.537,
+      "schema": 302.127,
+      "validate": 0.028,
+      "repair": 0.026,
+      "simulate": 0.024
+    },
+    "stage_pass": {
+      "intent": true,
+      "design": true,
+      "schema": true,
+      "validate": true,
+      "repair": true,
+      "simulate": true
+    },
+    "validation_ok": true,
+    "simulation_ok": true
+  },
+  {
+    "id": "edge_04",
+    "category": "edge_role_ambiguity",
+    "run_id": "fb753360",
+    "success": true,
+    "failed_stage": null,
+    "error": null,
+    "retries": 0,
+    "latency_s": 79.102,
+    "stage_times": {
+      "intent": 17.406,
+      "design": 22.3,
+      "schema": 39.332,
+      "validate": 0.02,
+      "repair": 0.016,
+      "simulate": 0.027
+    },
+    "stage_pass": {
+      "intent": true,
+      "design": true,
+      "schema": true,
+      "validate": true,
+      "repair": true,
+      "simulate": true
+    },
+    "validation_ok": true,
+    "simulation_ok": true
+  },
+  {
+    "id": "edge_05",
+    "category": "edge_missing_auth",
+    "run_id": "a7fe0ddc",
+    "success": true,
+    "failed_stage": null,
+    "error": null,
+    "retries": 0,
+    "latency_s": 86.661,
+    "stage_times": {
+      "intent": 10.277,
+      "design": 22.726,
+      "schema": 53.612,
+      "validate": 0.016,
+      "repair": 0.015,
+      "simulate": 0.014
+    },
+    "stage_pass": {
+      "intent": true,
+      "design": true,
+      "schema": true,
+      "validate": true,
+      "repair": true,
+      "simulate": true
+    },
+    "validation_ok": true,
+    "simulation_ok": true
+  },
+  {
+    "id": "edge_06",
+    "category": "edge_impossible",
+    "run_id": "0392b612",
+    "success": true,
+    "failed_stage": null,
+    "error": null,
+    "retries": 0,
+    "latency_s": 79.737,
+    "stage_times": {
+      "intent": 17.552,
+      "design": 24.504,
+      "schema": 37.63,
+      "validate": 0.018,
+      "repair": 0.016,
+      "simulate": 0.018
+    },
+    "stage_pass": {
+      "intent": true,
+      "design": true,
+      "schema": true,
+      "validate": true,
+      "repair": true,
+      "simulate": true
+    },
+    "validation_ok": true,
+    "simulation_ok": true
+  },
+  {
+    "id": "edge_07",
+    "category": "edge_overbroad",
+    "run_id": "3e7ea26d",
+    "success": true,
+    "failed_stage": null,
+    "error": null,
+    "retries": 0,
+    "latency_s": 74.66,
+    "stage_times": {
+      "intent": 10.367,
+      "design": 21.804,
+      "schema": 42.444,
+      "validate": 0.017,
+      "repair": 0.014,
+      "simulate": 0.014
+    },
+    "stage_pass": {
+      "intent": true,
+      "design": true,
+      "schema": true,
+      "validate": true,
+      "repair": true,
+      "simulate": true
+    },
+    "validation_ok": true,
+    "simulation_ok": true
+  },
+  {
+    "id": "edge_08",
+    "category": "edge_payment_ambiguity",
+    "run_id": "e9528be0",
+    "success": true,
+    "failed_stage": null,
+    "error": null,
+    "retries": 0,
+    "latency_s": 106.803,
+    "stage_times": {
+      "intent": 10.086,
+      "design": 21.403,
+      "schema": 75.265,
+      "validate": 0.015,
+      "repair": 0.014,
+      "simulate": 0.02
+    },
+    "stage_pass": {
+      "intent": true,
+      "design": true,
+      "schema": true,
+      "validate": true,
+      "repair": true,
+      "simulate": true
+    },
+    "validation_ok": true,
+    "simulation_ok": true
+  },
+  {
+    "id": "edge_09",
+    "category": "edge_unclear_database",
+    "run_id": "03d8319c",
+    "success": false,
+    "failed_stage": "intent",
+    "error": "Invalid JSON from model: Expecting value: line 1 column 1 (char 0)",
+    "retries": 0,
+    "latency_s": 35.79,
+    "stage_times": {
+      "intent": 35.789
+    },
+    "stage_pass": {
+      "intent": false
+    },
+    "validation_ok": false,
+    "simulation_ok": false
+  },
+  {
+    "id": "edge_10",
+    "category": "edge_security_sensitive",
+    "run_id": "d67663f4",
+    "success": true,
+    "failed_stage": null,
+    "error": null,
+    "retries": 0,
+    "latency_s": 83.571,
+    "stage_times": {
+      "intent": 15.346,
+      "design": 22.268,
+      "schema": 45.903,
+      "validate": 0.017,
+      "repair": 0.015,
+      "simulate": 0.022
+    },
+    "stage_pass": {
+      "intent": true,
+      "design": true,
+      "schema": true,
+      "validate": true,
+      "repair": true,
+      "simulate": true
+    },
+    "validation_ok": true,
+    "simulation_ok": true
+  }
+]

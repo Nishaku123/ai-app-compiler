@@ -1,0 +1,16 @@
+{
+  "run_id": "86e08e27",
+  "app_type": "web_app",
+  "summary": "short summary",
+  "features": [
+    "basic_application"
+  ],
+  "constraints": [],
+  "tech_preferences": {
+    "language": "python",
+    "framework": "fastapi",
+    "database": "sqlite"
+  },
+  "tone": "technical",
+  "confidence": 0.9
+}

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NL Compiler — AI System Blueprint</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="scanline"></div>
+
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-bracket">[</span>
+        <span class="logo-text">NL<span class="logo-accent">→</span>COMPILER</span>
+        <span class="logo-bracket">]</span>
+      </div>
+      <div class="header-meta">
+        <span class="badge" id="status-badge">IDLE</span>
+        <span class="run-id-display" id="run-id-display">run_id: —</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Input Panel -->
+    <section class="input-panel">
+      <div class="input-label">NATURAL LANGUAGE INPUT</div>
+      <textarea
+        id="nl-input"
+        class="nl-textarea"
+        placeholder="Describe the application you want to build...&#10;&#10;e.g. Build a task management app with JWT authentication, team workspaces, role-based permissions, and a dashboard for tracking project progress."
+        rows="5"
+      ></textarea>
+      <div class="input-actions">
+        <button id="run-btn" class="run-btn">
+          <span class="run-btn-icon">▶</span>
+          <span class="run-btn-text">Run Compiler</span>
+        </button>
+        <button id="reset-btn" class="reset-btn">↺ Reset</button>
+      </div>
+    </section>
+
+    <!-- Pipeline Progress -->
+    <section class="pipeline-track" id="pipeline-track">
+      <div class="track-stages">
+        <div class="track-stage" data-stage="intent">
+          <div class="stage-dot"></div>
+          <span>Intent</span>
+        </div>
+        <div class="track-connector"></div>
+        <div class="track-stage" data-stage="design">
+          <div class="stage-dot"></div>
+          <span>Design</span>
+        </div>
+        <div class="track-connector"></div>
+        <div class="track-stage" data-stage="schema">
+          <div class="stage-dot"></div>
+          <span>Schema</span>
+        </div>
+        <div class="track-connector"></div>
+        <div class="track-stage" data-stage="validate">
+          <div class="stage-dot"></div>
+          <span>Validate</span>
+        </div>
+        <div class="track-connector"></div>
+        <div class="track-stage" data-stage="repair">
+          <div class="stage-dot"></div>
+          <span>Repair</span>
+        </div>
+        <div class="track-connector"></div>
+        <div class="track-stage" data-stage="simulate">
+          <div class="stage-dot"></div>
+          <span>Simulate</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Output Cards -->
+    <section class="output-grid" id="output-grid">
+
+      <div class="stage-card" id="card-intent" data-stage="intent">
+        <div class="card-header">
+          <div class="card-title">
+            <span class="stage-num">01</span>
+            <span>Intent Extraction</span>
+          </div>
+          <div class="card-status" id="status-intent">—</div>
+        </div>
+        <div class="card-body">
+          <div class="card-loading" id="loading-intent">
+            <div class="spinner"></div><span>Parsing natural language…</span>
+          </div>
+          <pre class="card-output" id="output-intent"></pre>
+        </div>
+      </div>
+
+      <div class="stage-card" id="card-design" data-stage="design">
+        <div class="card-header">
+          <div class="card-title">
+            <span class="stage-num">02</span>
+            <span>System Design</span>
+          </div>
+          <div class="card-status" id="status-design">—</div>
+        </div>
+        <div class="card-body">
+          <div class="card-loading" id="loading-design">
+            <div class="spinner"></div><span>Generating architecture…</span>
+          </div>
+          <pre class="card-output" id="output-design"></pre>
+        </div>
+      </div>
+
+      <div class="stage-card" id="card-schema" data-stage="schema">
+        <div class="card-header">
+          <div class="card-title">
+            <span class="stage-num">03</span>
+            <span>Schema Generation</span>
+          </div>
+          <div class="card-status" id="status-schema">—</div>
+        </div>
+        <div class="card-body">
+          <div class="card-loading" id="loading-schema">
+            <div class="spinner"></div><span>Building UI / API / DB schemas…</span>
+          </div>
+          <pre class="card-output" id="output-schema"></pre>
+        </div>
+      </div>
+
+      <div class="stage-card" id="card-validate" data-stage="validate">
+        <div class="card-header">
+          <div class="card-title">
+            <span class="stage-num">04</span>
+            <span>Validation Engine</span>
+          </div>
+          <div class="card-status" id="status-validate">—</div>
+        </div>
+        <div class="card-body">
+          <div class="card-loading" id="loading-validate">
+            <div class="spinner"></div><span>Running cross-layer checks…</span>
+          </div>
+          <pre class="card-output" id="output-validate"></pre>
+        </div>
+      </div>
+
+      <div class="stage-card" id="card-repair" data-stage="repair">
+        <div class="card-header">
+          <div class="card-title">
+            <span class="stage-num">05</span>
+            <span>Repair Engine</span>
+          </div>
+          <div class="card-status" id="status-repair">—</div>
+        </div>
+        <div class="card-body">
+          <div class="card-loading" id="loading-repair">
+            <div class="spinner"></div><span>Patching inconsistencies…</span>
+          </div>
+          <pre class="card-output" id="output-repair"></pre>
+        </div>
+      </div>
+
+      <div class="stage-card" id="card-simulate" data-stage="simulate">
+        <div class="card-header">
+          <div class="card-title">
+            <span class="stage-num">06</span>
+            <span>Execution Simulation</span>
+          </div>
+          <div class="card-status" id="status-simulate">—</div>
+        </div>
+        <div class="card-body">
+          <div class="card-loading" id="loading-simulate">
+            <div class="spinner"></div><span>Simulating runtime flows…</span>
+          </div>
+          <pre class="card-output" id="output-simulate"></pre>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Summary Bar -->
+    <div class="summary-bar" id="summary-bar">
+      <div class="summary-item">
+        <span class="summary-label">STAGES</span>
+        <span class="summary-val" id="sum-stages">0 / 6</span>
+      </div>
+      <div class="summary-item">
+        <span class="summary-label">VALIDATION</span>
+        <span class="summary-val" id="sum-valid">—</span>
+      </div>
+      <div class="summary-item">
+        <span class="summary-label">SCENARIOS</span>
+        <span class="summary-val" id="sum-scenarios">—</span>
+      </div>
+      <div class="summary-item">
+        <span class="summary-label">REPAIRED</span>
+        <span class="summary-val" id="sum-repaired">—</span>
+      </div>
+    </div>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

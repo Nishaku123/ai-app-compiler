@@ -1,0 +1,118 @@
+{
+  "run_id": "86e08e27",
+  "simulations": [
+    {
+      "scenario": "login_flow",
+      "steps": [
+        {
+          "action": "POST /api/auth/login",
+          "actor": "anonymous",
+          "input": {
+            "email": "user@example.com",
+            "password": "\u2022\u2022\u2022\u2022\u2022\u2022"
+          },
+          "output": {
+            "detail": "auth endpoint not defined in schema"
+          },
+          "status": 404
+        }
+      ],
+      "success": false,
+      "reason": "No auth/login endpoint found in api_schema"
+    },
+    {
+      "scenario": "dashboard_access",
+      "steps": [
+        {
+          "action": "GET /dashboard",
+          "actor": "admin",
+          "input": {
+            "headers": {
+              "Authorization": "Bearer <jwt>"
+            }
+          },
+          "output": {
+            "page": "Dashboard",
+            "components": [
+              "DashboardView"
+            ]
+          },
+          "status": 200
+        },
+        {
+          "action": "GET /dashboard",
+          "actor": "anonymous",
+          "input": {
+            "headers": {}
+          },
+          "output": {
+            "detail": "Unauthorized"
+          },
+          "status": 401
+        }
+      ],
+      "success": true,
+      "reason": ""
+    },
+    {
+      "scenario": "crud_operation",
+      "steps": [
+        {
+          "action": "GET /api/user",
+          "actor": "admin",
+          "input": {},
+          "output": {
+            "items": [],
+            "total": 0
+          },
+          "status": 200
+        }
+      ],
+      "success": true,
+      "reason": ""
+    },
+    {
+      "scenario": "protected_route_access",
+      "steps": [
+        {
+          "action": "GET /api/user",
+          "actor": "admin",
+          "input": {
+            "headers": {
+              "Authorization": "Bearer <jwt>",
+              "role": "admin"
+            }
+          },
+          "output": {
+            "data": [
+              "id",
+              "email"
+            ]
+          },
+          "status": 200
+        },
+        {
+          "action": "GET /api/user",
+          "actor": "user",
+          "input": {
+            "headers": {
+              "Authorization": "Bearer <jwt>",
+              "role": "user"
+            }
+          },
+          "output": {
+            "data": []
+          },
+          "status": 200
+        }
+      ],
+      "success": true,
+      "reason": ""
+    }
+  ],
+  "summary": {
+    "total": 4,
+    "success": 3,
+    "failed": 1
+  }
+}

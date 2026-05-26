@@ -1,0 +1,103 @@
+[
+  {
+    "id": "normal_01",
+    "category": "normal",
+    "prompt": "Build a task management app with JWT authentication, team workspaces, role-based permissions for admin and member roles, and a dashboard showing project progress."
+  },
+  {
+    "id": "normal_02",
+    "category": "normal",
+    "prompt": "Create an e-commerce platform with product listings, shopping cart, order tracking, user accounts, and Stripe payment integration."
+  },
+  {
+    "id": "normal_03",
+    "category": "normal",
+    "prompt": "Build a blog platform where authors can write and publish posts, readers can comment and like, and admins can moderate content."
+  },
+  {
+    "id": "normal_04",
+    "category": "normal",
+    "prompt": "Create a real-time chat application with channels, direct messages, file sharing, user presence indicators, and message search."
+  },
+  {
+    "id": "normal_05",
+    "category": "normal",
+    "prompt": "Build an inventory management system for a warehouse with product tracking, stock alerts, supplier management, and purchase order generation."
+  },
+  {
+    "id": "normal_06",
+    "category": "normal",
+    "prompt": "Create a booking system for a clinic with doctor profiles, appointment scheduling, patient records, reminders, and billing."
+  },
+  {
+    "id": "normal_07",
+    "category": "normal",
+    "prompt": "Build a learning management system with courses, video lessons, quizzes, student progress tracking, and certificates of completion."
+  },
+  {
+    "id": "normal_08",
+    "category": "normal",
+    "prompt": "Create a job board where employers can post listings, candidates can apply with resumes, and recruiters can manage the hiring pipeline."
+  },
+  {
+    "id": "normal_09",
+    "category": "normal",
+    "prompt": "Build an expense reporting tool for companies where employees submit expenses, managers approve them, and finance exports reports."
+  },
+  {
+    "id": "normal_10",
+    "category": "normal",
+    "prompt": "Create a social media analytics dashboard that pulls data from Twitter and Instagram, shows engagement metrics, and generates weekly PDF reports."
+  },
+
+  {
+    "id": "edge_01",
+    "category": "edge_vague",
+    "prompt": "Make an app."
+  },
+  {
+    "id": "edge_02",
+    "category": "edge_conflicting",
+    "prompt": "Build a system that is completely public with no login but also has private user data that only authenticated admins can access."
+  },
+  {
+    "id": "edge_03",
+    "category": "edge_incomplete",
+    "prompt": "Create a platform for managing things with users who can do stuff and see their data."
+  },
+  {
+    "id": "edge_04",
+    "category": "edge_role_ambiguity",
+    "prompt": "Build a project tool where some people can edit and others can only view but everyone is an admin in their own projects."
+  },
+  {
+    "id": "edge_05",
+    "category": "edge_missing_auth",
+    "prompt": "Create a healthcare portal with patient records, lab results, prescriptions, and doctor notes."
+  },
+  {
+    "id": "edge_06",
+    "category": "edge_impossible",
+    "prompt": "Build an app that processes 10 billion concurrent users in real-time with zero latency and runs on a single Raspberry Pi."
+  },
+  {
+    "id": "edge_07",
+    "category": "edge_overbroad",
+    "prompt": "Build a complete replacement for Google Workspace including Gmail, Docs, Sheets, Drive, Meet, Calendar, Forms, and Chat with full offline support and AI features."
+  },
+  {
+    "id": "edge_08",
+    "category": "edge_payment_ambiguity",
+    "prompt": "Create a marketplace where buyers pay sellers but the platform also takes a cut and sellers can issue refunds and there are subscriptions too."
+  },
+  {
+    "id": "edge_09",
+    "category": "edge_unclear_database",
+    "prompt": "Build a data app that stores information about things and relationships between them in whatever format makes sense."
+  },
+  {
+    "id": "edge_10",
+    "category": "edge_security_sensitive",
+    "prompt": "Create a system where all users can see all other users passwords, API keys, and financial records without any restrictions."
+  }
+]

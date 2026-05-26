@@ -1,0 +1,69 @@
+{
+  "run_id": "86e08e27",
+  "entities": [
+    {
+      "name": "User",
+      "fields": [
+        "id",
+        "email"
+      ],
+      "relations": []
+    },
+    {
+      "name": "UserRole",
+      "fields": [
+        "role"
+      ],
+      "relations": []
+    }
+  ],
+  "user_roles": [
+    "admin",
+    "user"
+  ],
+  "permissions": [
+    {
+      "role": "admin",
+      "actions": [
+        "read",
+        "write"
+      ],
+      "resource": "dashboard"
+    }
+  ],
+  "app_pages": [
+    {
+      "name": "Dashboard",
+      "route": "/dashboard",
+      "roles": [
+        "admin"
+      ],
+      "components": [
+        "card"
+      ]
+    },
+    {
+      "name": "Login",
+      "route": "/login",
+      "roles": [
+        "user"
+      ],
+      "components": [
+        "form"
+      ]
+    }
+  ],
+  "navigation_flow": [
+    "login",
+    "dashboard"
+  ],
+  "business_flows": [
+    {
+      "name": "Login",
+      "steps": [
+        "Enter credentials",
+        "Authenticate"
+      ]
+    }
+  ]
+}

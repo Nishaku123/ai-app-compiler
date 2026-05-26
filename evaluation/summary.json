@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-05-26T09:05:52.441453+00:00",
+  "total_prompts": 20,
+  "successful_runs": 15,
+  "failed_runs": 5,
+  "success_rate": 0.75,
+  "avg_latency_s": 99.146,
+  "avg_retries": 0.0,
+  "total_retries": 0,
+  "validation_pass_rate": 0.75,
+  "simulation_pass_rate": 0.75,
+  "failure_by_stage": {
+    "intent": 5
+  },
+  "results_by_category": {
+    "normal": {
+      "total": 10,
+      "success": 8
+    },
+    "edge_vague": {
+      "total": 1,
+      "success": 0
+    },
+    "edge_conflicting": {
+      "total": 1,
+      "success": 0
+    },
+    "edge_incomplete": {
+      "total": 1,
+      "success": 1
+    },
+    "edge_role_ambiguity": {
+      "total": 1,
+      "success": 1
+    },
+    "edge_missing_auth": {
+      "total": 1,
+      "success": 1
+    },
+    "edge_impossible": {
+      "total": 1,
+      "success": 1
+    },
+    "edge_overbroad": {
+      "total": 1,
+      "success": 1
+    },
+    "edge_payment_ambiguity": {
+      "total": 1,
+      "success": 1
+    },
+    "edge_unclear_database": {
+      "total": 1,
+      "success": 0
+    },
+    "edge_security_sensitive": {
+      "total": 1,
+      "success": 1
+    }
+  }
+}
